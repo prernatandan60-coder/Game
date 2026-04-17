@@ -1,0 +1,61 @@
+.tik-container {
+  text-align: center;
+  margin-top: 50px;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* Title */
+.tik-container h2 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+/* Status */
+.status {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* Board */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Cell */
+.cell {
+  width: 80px;
+  height: 80px;
+  background: #1e293b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.cell:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+/* Button */
+.reset {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset:hover {
+  background: #16a34a;
+}
